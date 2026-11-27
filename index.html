@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic website of Subhadip Bhowmick, PhD Research Scholar in Mathematics at IIT Kharagpur.">
+  <title>Subhadip Bhowmick | Mathematics</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #176b87;
+      --teal: #2a9d8f;
+      --ink: #243b53;
+      --muted: #627d98;
+      --paper: #f5f8fb;
+      --white: #ffffff;
+      --line: #d9e2ec;
+      --soft: #eaf3f6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--paper);
+      font-family: Georgia, "Times New Roman", serif; line-height: 1.7;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--teal); text-decoration: underline; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10; background: rgba(16,42,67,.97);
+      color: white; box-shadow: 0 2px 12px rgba(16,42,67,.12);
+    }
+    .nav {
+      max-width: 1100px; margin: auto; padding: 0 24px; min-height: 64px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .brand { color: white; font-size: 1.08rem; font-weight: bold; letter-spacing: .2px; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; }
+    .navlinks a { color: #e6f1f5; font: 500 .9rem Arial, sans-serif; }
+    .hero {
+      background: linear-gradient(125deg, #102a43 0%, #176b87 68%, #2a9d8f 100%);
+      color: white; padding: 82px 24px 76px;
+    }
+    .hero-inner { max-width: 1100px; margin: auto; }
+    .eyebrow { color: #bce8e2; font: 700 .78rem Arial, sans-serif; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; margin: 12px 0 14px; font-weight: 500; }
+    .hero p { max-width: 720px; font-size: 1.18rem; color: #edf7fa; margin: 0 0 26px; }
+    .hero-meta { font: .95rem Arial, sans-serif; color: #d7edf0; }
+    .hero-meta span { margin-right: 18px; }
+    .button {
+      display: inline-block; padding: 10px 17px; margin: 8px 10px 0 0;
+      border: 1px solid rgba(255,255,255,.65); border-radius: 5px;
+      color: white; font: 600 .9rem Arial, sans-serif;
+    }
+    .button.primary { background: white; color: var(--navy); border-color: white; }
+    .button:hover { text-decoration: none; transform: translateY(-1px); }
+    main { max-width: 1100px; margin: auto; padding: 30px 24px 70px; }
+    section { padding: 34px 0 18px; scroll-margin-top: 78px; }
+    h2 { color: var(--navy); font-size: 1.85rem; font-weight: 500; margin: 0 0 18px; }
+    h2:after { content: ""; display: block; width: 54px; height: 3px; background: var(--teal); margin-top: 9px; }
+    h3 { color: var(--navy); margin: 0 0 5px; font-size: 1.12rem; }
+    p { margin-top: 7px; }
+    .intro { max-width: 850px; font-size: 1.08rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 8px;
+      padding: 20px 22px; box-shadow: 0 5px 18px rgba(16,42,67,.035);
+    }
+    .tag {
+      display: inline-block; background: var(--soft); color: #14566b;
+      padding: 4px 9px; border-radius: 20px; margin: 5px 5px 0 0;
+      font: .82rem Arial, sans-serif;
+    }
+    .item { border-left: 3px solid var(--teal); padding: 2px 0 3px 18px; margin: 0 0 22px; }
+    .subtle { color: var(--muted); font: .9rem Arial, sans-serif; }
+    .pub-title { font-weight: bold; color: var(--navy); }
+    .note { background: #edf6f7; border-radius: 7px; padding: 15px 18px; }
+    footer { background: var(--navy); color: #d9e7ef; padding: 25px 24px; text-align: center; font: .88rem Arial, sans-serif; }
+    footer a { color: #9edbd3; }
+    @media (max-width: 700px) {
+      .nav { align-items: flex-start; flex-direction: column; padding-top: 13px; padding-bottom: 13px; }
+      .navlinks { gap: 10px 15px; }
+      .hero { padding: 58px 22px; }
+      .grid { grid-template-columns: 1fr; }
+      main { padding-left: 20px; padding-right: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Subhadip Bhowmick</a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#talks">Talks</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div class="eyebrow">Mathematics · Research</div>
+      <h1>Subhadip Bhowmick</h1>
+      <p>PhD Research Scholar in Mathematics at the Indian Institute of Technology Kharagpur. My research lies in homological commutative algebra, with a focus on linkage theory and homological invariants.</p>
+      <div class="hero-meta">
+        <span>Department of Mathematics</span>
+        <span>IIT Kharagpur, India</span>
+      </div>
+      <a class="button primary" href="#research">Explore my research</a>
+      <a class="button" href="#publications">Selected work</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p class="intro">I am a PhD Research Scholar (UGC) in the Department of Mathematics at the Indian Institute of Technology Kharagpur, where I work under the supervision of <strong>Dr. Dipankar Ghosh</strong>. I am interested in homological methods in commutative algebra, particularly the behaviour of algebraic and homological invariants under linkage.</p>
+      <p class="subtle">ORCID: <a href="https://orcid.org/0009-0001-6417-6588" target="_blank" rel="noopener">0009-0001-6417-6588</a></p>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <div class="card">
+        <span class="tag">Homological Commutative Algebra</span>
+        <span class="tag">Linkage Theory</span>
+        <span class="tag">Homological Invariants</span>
+        <span class="tag">Castelnuovo–Mumford Regularity</span>
+        <span class="tag">Local Cohomology</span>
+        <span class="tag">Combinatorial Commutative Algebra</span>
+        <span class="tag">Derived Categories</span>
+        <p>My current interests include the behaviour of complexity, curvature, complete intersection dimension, asymptotic (co)homology, local cohomology, and Castelnuovo–Mumford regularity under linkage.</p>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications & preprints</h2>
+      <div class="item">
+        <div class="pub-title">Complexity, Curvature, and Homological Dimension of Modules under Linkage</div>
+        <div>Subhadip Bhowmick and Dipankar Ghosh</div>
+        <div class="subtle">Preprint, 2026</div>
+        <p>Studies the relationship between complexity, curvature, and homological dimensions of linked modules over Gorenstein and complete intersection local rings.</p>
+        <a href="https://arxiv.org/abs/2606.03425" target="_blank" rel="noopener">arXiv:2606.03425</a>
+      </div>
+      <div class="item">
+        <div class="pub-title">Asymptotic behavior of (co)homologies under linkage</div>
+        <div>Subhadip Bhowmick, Dipankar Ghosh, and Mouma Samanta</div>
+        <div class="subtle">Preprint, 2026</div>
+        <p>On asymptotic properties of (co)homological invariants and their complexity and curvature under linkage.</p>
+        <span class="subtle">Add a public preprint or journal link here when available.</span>
+      </div>
+      <div class="item">
+        <div class="pub-title">Castelnuovo–Mumford Regularity under Linkage</div>
+        <div>Joint work with Marc Chardin and Dipankar Ghosh</div>
+        <div class="subtle">Work in progress</div>
+        <p>Investigates the behaviour of Castelnuovo–Mumford regularity and local cohomology under linkage.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>PhD in Mathematics</h3>
+          <div>Indian Institute of Technology Kharagpur</div>
+          <div class="subtle">2023–present · Department of Mathematics</div>
+          <p>Research area: Homological Commutative Algebra</p>
+        </div>
+        <div class="card">
+          <h3>MSc in Mathematics</h3>
+          <div>Indian Institute of Technology Kharagpur</div>
+          <div class="subtle">2021–2023 · CGPA: 8.66</div>
+          <p>Project: <em>Ext and Tor Functors in Homological Algebra</em></p>
+        </div>
+        <div class="card">
+          <h3>BSc in Mathematics</h3>
+          <div>Midnapore College (Autonomous)</div>
+          <div class="subtle">2018–2021 · CGPA: 8.66</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="talks">
+      <h2>Selected talks & academic activities</h2>
+      <div class="item">
+        <h3>AMS Contributed Paper Session on Commutative Algebra</h3>
+        <div class="subtle">Joint Mathematics Meetings 2027 · Chicago, USA</div>
+        <p>Accepted presentation: “Complexity, curvature and homological dimension of modules under linkage.”</p>
+      </div>
+      <div class="item">
+        <h3>Algebra and Geometry 2026</h3>
+        <div class="subtle">Chennai Mathematical Institute · December 2026</div>
+        <p>Poster presentation on asymptotic behaviour of (co)homologies and their complexity and curvature under linkage.</p>
+      </div>
+      <div class="item">
+        <h3>Second Brazilian Northeastern Meeting</h3>
+        <div class="subtle">Aracaju, Brazil · April 2027</div>
+        <p>Accepted presentation on asymptotic behaviour of (co)homologies under linkage.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Department of Mathematics</strong><br>Indian Institute of Technology Kharagpur<br>Kharagpur, West Bengal 721302, India</p>
+        <p>Email: <span class="subtle">Add your preferred academic email address</span></p>
+        <p>
+          <a href="https://orcid.org/0009-0001-6417-6588" target="_blank" rel="noopener">ORCID</a>
+          &nbsp;·&nbsp; <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          &nbsp;·&nbsp; <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Subhadip Bhowmick · Academic website
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
