@@ -42,7 +42,16 @@ a:hover { color: var(--teal); text-decoration: underline; }
   background: linear-gradient(125deg, #102a43 0%, #176b87 68%, #2a9d8f 100%);
   color: white; padding: 82px 24px 76px;
 }
-.hero-inner { max-width: 1100px; margin: auto; }
+.hero-inner {
+  max-width: 1100px; margin: auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 48px;
+}
+.hero-text { flex: 1; min-width: 0; }
+.hero-photo {
+  width: 260px; height: 340px; flex: none; object-fit: cover; object-position: 50% 20%;
+  border-radius: 14px; border: 4px solid rgba(255,255,255,.85);
+  box-shadow: 0 14px 36px rgba(0,0,0,.28);
+}
 .eyebrow { color: #bce8e2; font: 700 .78rem Arial, sans-serif; letter-spacing: 2px; text-transform: uppercase; }
 h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; margin: 12px 0 14px; font-weight: 500; }
 .hero p { max-width: 720px; font-size: 1.18rem; color: #edf7fa; margin: 0 0 26px; }
@@ -112,6 +121,8 @@ footer a { color: #9edbd3; }
   .nav { align-items: flex-start; flex-direction: column; padding-top: 13px; padding-bottom: 13px; }
   .navlinks { gap: 10px 15px; }
   .hero { padding: 58px 22px; }
+  .hero-inner { flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
+  .hero-photo { width: 180px; height: 235px; }
   .grid { grid-template-columns: 1fr; }
   main { padding-left: 20px; padding-right: 20px; }
   .subtabs button { padding: 9px 12px; }
